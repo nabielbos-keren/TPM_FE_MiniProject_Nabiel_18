@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Register Page</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a href="index2.html" class="top-btn">Login</a>
+
+<div class="container">
+
+    <div class="left-side">
+        <img src="Rectangle 14.png" alt="" class="main-img">
+    </div>
+
+    <div class="right-side">
+        <h2>Registration</h2>
+
+        <form id="registerForm" action="#" method="post" novalidate>
+            <label for="firstName">FIRST NAME</label>
+            <input id="firstName" name="firstName" type="text" required>
+
+            <label for="email">EMAIL ADDRESS</label>
+            <input id="email" name="email" type="email" required>
+
+            <label for="password">PASSWORD</label>
+            <input id="password" name="password" type="password" minlength="6" required>
+
+            <label for="confirmPassword">CONFIRM PASSWORD</label>
+            <input id="confirmPassword" name="confirmPassword" type="password" minlength="6" required>
+
+            <label class="checkbox">
+                <input id="agree" name="agree" type="checkbox" required>
+                <span>I agree to Terms of Service and Privacy Policy.</span>
+            </label>
+
+            <button class="primary-btn" type="submit"> CREATE AN ACCOUNT</button>
+        </form>
+
+        <div class="or-text">OR</div>
+
+        <div class="social-login">
+            <img src="google.png" alt="">
+            <img src="apple.png" alt="">
+            <img src="facebook.png" alt="">
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>
